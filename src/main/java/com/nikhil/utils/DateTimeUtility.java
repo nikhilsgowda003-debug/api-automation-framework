@@ -1,0 +1,25 @@
+package com.nikhil.utils;
+
+import java.time.LocalDateTime;
+import java.time.format.DateTimeFormatter;
+
+public class DateTimeUtility {
+
+    public static String getCurrentDateTime() {
+
+        return LocalDateTime.now().format(
+                DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm:ss"));
+    }
+
+    public static String getCurrentDate() {
+
+        return LocalDateTime.now().format(
+                DateTimeFormatter.ofPattern("yyyy-MM-dd"));
+    }
+
+    public static String getCurrentTime() {
+
+        return LocalDateTime.now().format(
+                DateTimeFormatter.ofPattern("HH:mm:ss"));
+    }
+}
